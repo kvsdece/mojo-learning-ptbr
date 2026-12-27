@@ -1,5 +1,15 @@
 # Introducao a Mojo 🔥 (`mojo-learning-ptbr`)
 
+<div align="center">
+  <a href="https://www.modular.com/" target="_blank">
+    <img src="assets/modular-logo.png" alt="Modular" width="180">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://mojolang.org/" target="_blank">
+    <img src="assets/mojo-logo.svg" alt="Mojo" width="180">
+  </a>
+</div>
+
 Manual didático em português (**PT-BR**) adaptado para a sintaxe oficial do **Mojo 1.3.0** (Modular), cobrindo desde lógica de programação básica até estruturas de dados, semântica de valor e aplicações clássicas de Sistemas Operacionais.
 
 > **Aviso de Uso:** Este repositório tem finalidade **exclusivamente educativa e de estudo pessoal**, sem fins comerciais.
